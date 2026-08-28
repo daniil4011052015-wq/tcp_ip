@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ 
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+     <nav>
+        <a href="index.html">главная</a>
+        <a href="link_layer.html">канальный уровень</a>
+        <a href="cetevoy_level.html">сетевой уровень</a>
+        <a href="trancport.html">транспротный уровень</a>
+        <a href="prikladnoy.html">Прикладной уровень</a>
+    </nav>
+<div id="main">
+     <button onclick="changeback_white()" id="day">☀️</button>
+    <button onclick="changeback_black()" id="night">🌙</button>
+    <button id="rf" onclick="changeback_blue()" id=vzom>🌎</button>
+    <div id="main">
+
+<img src="image_1/tcpip10.png" alt="">
+    
+    <h1>Канальный уровень </h1>
+    <p>(Link Layer / Network Interface Layer) в модели TCP/IP отвечает за физическую доставку данных в пределах одной локальной сети между соседними устройствами.Главные задачи уровняПередача кадров (фреймов): разбиение данных из межсетевого уровня на пакеты/фреймы для отправки через среду передачи.Физическая адресация: использование MAC-адресов сетевых карт для точной доставки получателю.Управление доступом к среде: определение правил отправки сигналов по проводам или радиоканалу (например, через Ethernet или Wi-Fi).</p>
+<h2>Главные задачи уровня</h2>
+<li>Передача кадров (фреймов): разбиение данных из межсетевого уровня на пакеты/фреймы для отправки через среду передачи.0</li>
+<li>Физическая адресация: использование MAC-адресов сетевых карт для точной доставки получателю.</li>
+<li>Управление доступом к среде: определение правил отправки сигналов по проводам или радиоканалу (например, через Интернет или Wi-Fi).</li>
+<h2>Популярные протоколы</h2>
+<li>Ethernet — стандарт для проводных локальных сетей.</li>
+<li>Wi-Fi (IEEE 802.11) — стандарт для беспроводных сетей.</li>
+<li> PPP -Point-to-Point Protocol- протокол для прямого соединения между двумя узлами.</li>
+
+
+
+</div>
+
+
+
+<button id="dont_push" onclick="changeback_red()" id=vzom>не нажимай на меня!!!💀</button>
+        <div id="skull">💀</div>
+
+      
+        
+
+
+
+        <div class="container">
+            <h1 style="color: rgb(255, 102, 0)">Счетчик кликов</h1>
+            <p>Количество кликов: <span id="counter"> 0</span> </p>
+            <button id="clickButton">
+                Нажми на меня!
+            </button>
+        </div>
+        
+
+<script>
+            function changeback_black() {
+                var body = document.body;
+                console.log(body);
+                body.style.background = "black";
+                body.style.color = "white";
+
+
+            }
+
+            function changeback_white() {
+                var body = document.body;
+                console.log(body);
+                body.style.background = "white";
+                body.style.color = "black";
+
+
+
+            }
+
+            function changeback_red() {
+                const skull=document.getElementById('skull');
+                var body = document.body;
+                console.log(body);
+                body.style.background = "red";
+                body.style.color = "red";
+                skull.style.display='block';   
+
+
+
+            }
+
+
+            function changeback_blue() {
+                var body = document.body;
+                console.log(body);
+                body.style.background = "green";
+                body.style.color = "white";
+            }
+
+
+
+            let counter = 0;//задаем изначальное значение счетчика
+
+            //получаем доступ к элементам по из идентификатору:
+            const clickButton = document.getElementById("clickButton");//доступ к кнопке
+            const counterDisplay = document.getElementById("counter");//доступ к span со счетчиком
+
+            clickButton.addEventListener("click", function () {//добавляем слушатель, который отработает при нажатии кнопки
+                counter++;//увеличиваем значение счетчсика на 1 при каждом нажатии
+                counterDisplay.textContent = counter;//передаем это значение в наш span
+            });
+
+        </script>
+
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">главная</a>
+        <a href="link_layer.html">канальный уровень</a>
+        <a href="cetevoy_level.html">сетевой уровень</a>
+        <a href="trancport.html">транспротный уровень</a>
+        <a href="prikladnoy.html">Прикладной уровень</a>
+</nav>
+<div id="main">
+     <button onclick="changeback_white()" id="day">☀️</button>
+    <button onclick="changeback_black()" id="night">🌙</button>
+    <button id="rf" onclick="changeback_blue()" id=vzom>🌎</button>
+    <div id="main">
+    <h1>Канальный уровень</h1>
+
+<img src="image_1/tcpip9.jpg" alt="">
+
+    <p>Канальный уровень в модели TCP/IP — это самый нижний уровень, который отвечает за передачу данных между
+        устройствами в пределах одной физической сети или её сегмента. Он обеспечивает физическое соединение и передачу
+        данных по среде, такой как Ethernet-кабель или Wi-Fi.Канальный уровень в модели TCP/IP — это самый нижний
+        уровень, который отвечает за передачу данных между устройствами в пределах одной физической сети или её
+        сегмента.
+
+        Он обеспечивает физическое соединение и передачу данных по среде, такой как Ethernet-кабель или Wi-Fi.</p>
+    <h2>Основные задачи канального уровня</h2>
+
+<p>
+    <ul>
+        <li>
+            Формирование кадров (фреймов). Данные разбиваются на структурированные единицы для отправки. Каждый фрейм содержит часть передаваемой информации и служебные данные, включая MAC-адреса отправителя и получателя.
+        </li>
+        <li>
+            Адресация. Для определения получателей и отправителей используются уникальные физические MAC-адреса устройств. 
+        </li>
+<li>Контроль доступа к среде. Устанавливаются механизмы, которые определяют порядок передачи данных, чтобы избежать конфликтов при одновременной работе нескольких устройств.</li>
+<li>Обнаружение и исправление ошибок. Применяются методы проверки целостности данных (например, вычисление контрольных сумм). Если возникает ошибка, устройство может запросить повторную передачу фрейма. </li>
+
+
+
+
+<h2>Основные функции сетевого уровня</h2>
+        <p>Вот список ключевых задач, которые он выполняет:</p>
+        <ul>
+
+<li>Логическая адресация устройств (IP-адреса).</li>
+            <li>Маршрутизация — выбор лучшего пути для пакета.</li>
+            <li>Фрагментация пакетов, если они слишком большие для передачи.</li>
+            <li>Интеграция различных типов сетей.</li>
+
+        <ul>
+
+
+<h3>Главные особенности</h3>
+
+
+<li>Объединение уровней: В отличие от модели OSI (где разделены физический и канальный уровни), модель TCP/IP объединяет их в один сетевой интерфейс или канальный уровень.</li>
+<li>Единица данных: На этом уровне информация упаковывается в кадры (фреймы).</li>
+<li>Адресация: Использует физические MAC-адреса сетевых карт, а не IP-адреса.</li>
+<li></li>
+
+<h2>Основные функции</h2>
+<li>Физическая передача: Обеспечивает передачу сигналов по кабелям (например, Ethernet) или по воздуху (Wi-Fi).</li>
+<li>Доступ к среде: Регулирует, когда и как устройство может начать передачу данных, чтобы избежать столкновений сигналов (коллизий).</li>
+<li> Проверяет целостность принятых кадров.</li>
+
+</div>
+
+
+
+
+
+
+<button id="dont_push" onclick="changeback_red()" id=vzom>не нажимай на меня!!!💀</button>
+        <div id="skull">💀</div>
+
+      
+        
+
+
+
+        <div class="container">
+            <h1 style="color: rgb(255, 102, 0)">Счетчик кликов</h1>
+            <p>Количество кликов: <span id="counter"> 0</span> </p>
+            <button id="clickButton">
+                Нажми на меня!
+            </button>
+        </div>
+        
+
+<script>
+            function changeback_black() {
+                var body = document.body;
+                console.log(body);
+                body.style.background = "black";
+                body.style.color = "white";
+
+
+            }
+
+            function changeback_white() {
+                var body = document.body;
+                console.log(body);
+                body.style.background = "white";
+                body.style.color = "black";
+
+
+
+            }
+
+            function changeback_red() {
+                const skull=document.getElementById('skull');
+                var body = document.body;
+                console.log(body);
+                body.style.background = "red";
+                body.style.color = "red";
+                skull.style.display='block';   
+
+
+
+            }
+
+
+            function changeback_blue() {
+                var body = document.body;
+                console.log(body);
+                body.style.background = "green";
+                body.style.color = "white";
+            }
+
+
+
+            let counter = 0;//задаем изначальное значение счетчика
+
+            //получаем доступ к элементам по из идентификатору:
+            const clickButton = document.getElementById("clickButton");//доступ к кнопке
+            const counterDisplay = document.getElementById("counter");//доступ к span со счетчиком
+
+            clickButton.addEventListener("click", function () {//добавляем слушатель, который отработает при нажатии кнопки
+                counter++;//увеличиваем значение счетчсика на 1 при каждом нажатии
+                counterDisplay.textContent = counter;//передаем это значение в наш span
+            });
+
+        </script>
+</body>
+
+</html>
