@@ -71,7 +71,7 @@ p span {
     color: rgb(0, 255, 0);
 }
 #skull{display: none;
-font-size: 500px;
+font-size: 50vw;
 position: fixed;
 top: 10%;
 left: 10%;
